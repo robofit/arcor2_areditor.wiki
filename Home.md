@@ -9,4 +9,16 @@
 
 ## What is AREditor for
 
+AREditor is designed to do the following:
+
+* Anotate (not only) robotic workspace
+    * Anotate all devices in scene
+    * Anotate important spatial points
+* Create program by:
+    * anchoring actions to anotated points
+    * connecting actions to specify program flow  
+* Manage (not only) robotic workspace
+    * Create and run packages with created programs
+    
+
 ## Authors
