@@ -7,3 +7,7 @@
 ### AR Settings
 
 ### Editor settings
+
+## Selector menu
+
+## Objet manipulation menu
