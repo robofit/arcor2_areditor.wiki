@@ -19,3 +19,5 @@
 > něco o tom jak se automaticky pojmenují objekty, jak je přejmenovat apod
 
 ### Removal
+
+### Duplication
