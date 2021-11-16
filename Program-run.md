@@ -1,0 +1,1 @@
+> popis jak vypadá když běží package, co se děje, jak se to dá ovládat
