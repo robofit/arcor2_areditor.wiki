@@ -6,7 +6,7 @@
 
 ## What is AREditor
 
-`Obecný popis editoru společně s arcor2`
+> Obecný popis editoru společně s arcor2
 
 ## What is AREditor for
 
