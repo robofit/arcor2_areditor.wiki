@@ -11,3 +11,11 @@
 ## Selector menu
 
 ## Object manipulation menu
+
+## Objects management
+
+### Names
+
+> něco o tom jak se automaticky pojmenují objekty, jak je přejmenovat apod
+
+### Removal
