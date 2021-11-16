@@ -10,4 +10,4 @@
 
 ## Selector menu
 
-## Objet manipulation menu
+## Object manipulation menu
