@@ -12,7 +12,7 @@ asdf
 
 #### Manual positioning
 
-See [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Object-manipulation#action-objects)
+See [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Common#objet-manipulation-menu)
 
 #### Action object aiming
 
