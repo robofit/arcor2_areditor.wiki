@@ -6,6 +6,7 @@
 
 ## What is AREditor
 
+`Obecný popis editoru společně s arcor2`
 
 ## What is AREditor for
 
@@ -22,3 +23,5 @@ AREditor is designed to do the following:
     
 
 ## Authors
+
+Created by Robo@FIT group at Faculty of Information Technology, Brno University of Technology
