@@ -25,6 +25,14 @@ The first tab (with AR icon) contains AR-related settings:
 
 [[/images/mainSettingsMenuAR.png]]
 
+### Project parameters
+The second tab is available only for project editor and contains a list of all project parameters in the current project with their value. In the lower part of the menu, a Add project parameter button is presented, which could be used to create a new project parameter. 
+
+[[/images/mainSettingsMenuEditorProjectParameters.png]]
+
+By clicking on any of the listed paramters, a parameter detail dialog is shown to the user. In this dialog, the name and value of the parameter could be altered. Using the trash can in the top right corner the parameter could be removed. When new parameter is beeing created, the type of the parameter could be set as well. At the moment, the _string_, _integer_, _boolean_ and _double_ parameters are supported.
+
+[[/images/projectParameterDetail.png]]
 
 ### Editor settings
 
