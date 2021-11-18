@@ -82,3 +82,25 @@ The context menu of a Package has a package name in its header, followed by a li
 
 [[/images/packageContextMenu.png]]
 
+## Hamburger menu
+
+On the left side of the screen a Hamburger menu is located. It is consisted of three blocks. In the first block a common info is presented, such as hostname or IP address of ARServer, version of AREditor and version of ARServer.
+
+Using the buttons in the second block, the user could limit shown scenes / projects / packages to starred only (star could be added to any scene / project / package using its context menu).
+
+In the last block, following buttons are presented:
+
+* Notifications
+    * Opens list of all notifications from the current instance of application
+* Save logs
+    * Saves logs (i.e. all notifications, errors, exceptions and communication with the ARServer) both localy on the device and remotely to the ARServer
+* Settings
+    * Not implemented at the moment
+* AutoCalibration ON/OFF
+    * Turns on and off automatic recalibration of the device, i.e. decides if the application should try to recalibrate in regular intervals or only on demand from the user
+* Disconnect
+    * Disconnects from the server
+* Exit
+    * Turns off the application
+
+[[/images/hamburgerMenu.png]]
