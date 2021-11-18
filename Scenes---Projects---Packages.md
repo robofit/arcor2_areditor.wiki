@@ -62,3 +62,23 @@ In the Packages tab, a list of all available Packages is presented.
 
 [[/images/packagesList.png]]
 
+Each tile contains name of the Package, attached image, name of the project from which the package was exported, date and time when the package was created and three dots to open a context menu.
+
+[[/images/packageDetail.png]]
+
+The context menu of a Package has a package name in its header, followed by a list of buttons:
+
+* Add star / Remove star
+    * Serves for adding or removing of package to the list of favorite packages
+* Show related projects
+    * Switches to projects list and shows project from which the selected package was created (if it is available)
+* Rename
+    * Renames selected package
+* Change image
+    * Opens default camera application and allows user to change thumbnail of package detail
+* Remove
+    * Deletes selected pacakge
+
+
+[[/images/packageContextMenu.png]]
+
