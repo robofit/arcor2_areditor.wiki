@@ -25,9 +25,27 @@ The first tab (with AR icon) contains AR-related settings:
 
 [[/images/mainSettingsMenuAR.png]]
 
-### AR Settings
 
 ### Editor settings
+
+The third tab with the icon of gear wheel contains following settings of the AREditor:
+
+* Connections visible (only available in project editor)
+    * Decides, whether or not the connections between actions should be visible
+* Orientations visible (only available in project editor)
+    * Decides, whether or not the arrows, representing AP orientation, should be visible
+* Interactable
+    * Decides, whether or not the action objects could be interacted with (could be used to temporarily disable any interaction with action objects, e.g. in cases when editing program and only interaction with AP or actions is desirable)
+* Show robots EE
+    * Decides, whether or not the arrows, representing robots end effectors, should be visible
+* Visibility
+    * Global settings of action objects visibility
+* AP size (only available in project editor)
+    * Global settings of action points dimensions
+* Project service URI
+    * Settings of location, where models of action objects and robots are available
+
+[[/images/mainSettingsMenuEditorProject.png]]
 
 ## Selector menu
 
