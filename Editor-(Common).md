@@ -1,4 +1,4 @@
-> Common stuff 
+The **Editor** is a AR-related part of the application, which is responsible for any 3D visualisation and interaction. There is **Scene Editor** for creating and editing of scenes and **Project Editor** for creating and editing of projects. Detailed information of these two editors are to be found in respective pages. Here you can find common information, shared between both editors. 
 
 ## Hamburger menu
 
