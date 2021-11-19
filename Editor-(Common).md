@@ -74,6 +74,8 @@ Selector menu, combined with _Sight_ in the center of the screen, servers as the
 
 [[/images/selectorMenuAim.png]]
 
+The list of the items is hierarchical, meaning i.e. _actions_ or _orientations_ are subitems of action points, _end effectors_ are subitems of robots etc.
+
 ### Pre-selected and lock-selected objects ###
 
 Using the raytracing, the selector menu constantly looking for _nearest_ object, based on custom metric. The _nearest_ object gains yellow overlay around its item in the list and also around the 3D object itself. When the user _clicks_ on the objects item in the selector menu, the selection becomes _locked_, the item gets red background and the objects will remain selected regardless of tablet motion. By _clinking_ on the selected item the objects will be _unlocked_ and the application will start to looking for _nearest_ object again. By _clicking_ on another object while some is already _locked_, the original will gets _unlocked_ and the new one will gets _locked_.
@@ -86,6 +88,24 @@ Using the raytracing, the selector menu constantly looking for _nearest_ object,
 This is the default variant of selector menu, which shows a subset of objects, based on the position of the tablet and the _Sight_ in the middle of the screen.
 
 [[/images/selectorMenuAim.png]]
+
+### Alphabet selector menu ###
+
+In this tab, all objects in the scene (except for those on blocklist) are presented in the list. All of them are collapsed by default, meaning that to find any action, the user needs to expand related _action point_.
+
+[[/images/selectorMenuAlphabet.png]]
+
+### NoPose selector menu ###
+
+All objects which has not defined pose (i.e. any services) are located in this tab. These objects could not be selected using the _Aim selector menu_ as they are not visualised in the scene.
+
+[[/images/selectorMenuNoPose.png]]
+
+### Blocklist selector menu ###
+
+This tab contains all action objects which had been put on the blocklist. 
+
+[[/images/selectorMenuBlockList.png]]
 
 ## Object manipulation menu
 
