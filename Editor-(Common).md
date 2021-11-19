@@ -105,7 +105,7 @@ All objects which has not defined pose (i.e. any services) are located in this t
 
 This tab contains all action objects which had been put on the blocklist. 
 
-[[/images/selectorMenuBlockList.png]]
+[[/images/selectorMenuBlocklist.png]]
 
 ## Object manipulation menu
 
