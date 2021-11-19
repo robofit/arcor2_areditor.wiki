@@ -2,6 +2,19 @@ The **Editor** is a AR-related part of the application, which is responsible for
 
 ## Hamburger menu
 
+In the **Editor** hamburger menu can be seen hostname or IP address of the **ARServer** in the top line, followed by several buttons:
+
+* Save logs
+    * Saves all notifications, errors and communication with the server into local file and uploaded to the **ARSever** as well
+* Show notifications
+    * Shows all notifications since the app started
+* Disconnect
+    * Disconnects from the server
+* Exit
+    * Turns off the application
+
+[[/images/editorHamburgerMenu.png]]
+
 ## Main editor settings
 
 Main editor settings contains useful settings related to augmented reality and AREditor itself. It could be found under the gear wheel icon in Home category. 
