@@ -72,13 +72,18 @@ The third tab with the icon of gear wheel contains following settings of the ARE
 
 Selector menu, combined with _Sight_ in the center of the screen, servers as the main interaction widget for object selection. It has four tabs on the lower side of the menu: _Aim_, _Alphabet_, _NoPose_ and _BlockList_. A four filter buttons are presented on the top edge, which allows users to disable _robots_, _action objects_, _action points_ and _actions_ from interaction. In the middle of the menu a list of objects is located. Each item of the list consists of a icon of the object, followed by its name. 
 
+[[/images/selectorMenuAim.png]]
+
 ### Pre-selected and lock-selected objects ###
 
 Using the raytracing, the selector menu constantly looking for _nearest_ object, based on custom metric. The _nearest_ object gains yellow overlay around its item in the list and also around the 3D object itself. When the user _clicks_ on the objects item in the selector menu, the selection becomes _locked_, the item gets red background and the objects will remain selected regardless of tablet motion. By _clinking_ on the selected item the objects will be _unlocked_ and the application will start to looking for _nearest_ object again. By _clicking_ on another object while some is already _locked_, the original will gets _unlocked_ and the new one will gets _locked_.
 
+[[/images/preSelected.png]]
+[[/images/lockSelected.png]]
+
 ### Aim selector menu ###
 
-This is the default variant of selector menu, which shows a subset of objects, based on the position of tablet and the _Sight_ in the middle of the screen.
+This is the default variant of selector menu, which shows a subset of objects, based on the position of the tablet and the _Sight_ in the middle of the screen.
 
 [[/images/selectorMenuAim.png]]
 
