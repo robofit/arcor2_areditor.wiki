@@ -109,6 +109,12 @@ This tab contains all action objects which had been put on the blocklist.
 
 ## Object manipulation menu
 
+The object manipulation menu could be used to:
+
+* Move (_action object_, _collision object_, _action point_)
+* Rotate (_action object_, _collision object_)
+* Scale (_collision object_)
+
 ## Objects management
 
 ### Names
