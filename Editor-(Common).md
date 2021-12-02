@@ -115,6 +115,12 @@ The object manipulation menu could be used to:
 * Rotate (_action object_, _collision object_)
 * Scale (_collision object_)
 
+The desired transform could be set using buttons in the lower part of the menu.
+
+TODO: gizmo, kolečko, tlačítka
+
+## Robot stepping menu
+
 ## Objects management
 
 ### Names
