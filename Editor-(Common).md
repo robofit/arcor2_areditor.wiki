@@ -70,7 +70,7 @@ The third tab with the icon of gear wheel contains following settings of the ARE
 
 ## Selector menu
 
-Selector menu, combined with _Sight_ in the center of the screen, servers as the main interaction widget for object selection. It has four tabs on the lower side of the menu: _Aim_, _Alphabet_, _NoPose_ and _BlockList_. A four filter buttons are presented on the top edge, which allows users to disable _robots_, _action objects_, _action points_ and _actions_ from interaction. In the middle of the menu a list of objects is located. Each item of the list consists of a icon of the object, followed by its name. 
+Selector menu, combined with _Crosshair_ in the center of the screen, servers as the main interaction widget for object selection. It has four tabs on the lower side of the menu: _Aim_, _Alphabet_, _NoPose_ and _BlockList_. A four filter buttons are presented on the top edge, which allows users to disable _robots_, _action objects_, _action points_ and _actions_ from interaction. In the middle of the menu a list of objects is located. Each item of the list consists of a icon of the object, followed by its name. 
 
 [[/images/selectorMenuAim.png]]
 
@@ -85,7 +85,7 @@ Using the raytracing, the selector menu constantly looking for _nearest_ object,
 
 ### Aim selector menu ###
 
-This is the default variant of selector menu, which shows a subset of objects, based on the position of the tablet and the _Sight_ in the middle of the screen.
+This is the default variant of selector menu, which shows a subset of objects, based on the position of the tablet and the _Crosshair_ in the middle of the screen.
 
 [[/images/selectorMenuAim.png]]
 
