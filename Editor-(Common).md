@@ -131,10 +131,11 @@ The transform menu could be switched to the robot-mode with the switch in the le
 
 ## Robot stepping menu
 
-For 
+For the movement of the robot a robot stepping menu could be used. The robot stepping menu could be opened using the arrows button under the robot category. The menu itself has similar appearance as the object manipulation menu. Instead of the transform wheel, there are just two buttons (+, -) for making of one step in the selected axis, using the plus for movement in the direction of the axis, or the minus for movement in the opposite direction. The lenght of the step could be set using the arrows under the buttons. For movement axis selection, the same gizmo as with the object manipulation menu.
 
+In the above part of the menu, there is a button with the palm icon, which could be used to release the robot's actuators and allow manual navigation of the robot. Next to it, a button "Set perpendicular" button is placed, which serves for aligning of the end-effector perpendicular to the ground. Bellow these buttons, a speed slider is presented, which will affect the speed of the end-effector movement.
 
-
+Three switches are presented in the left part of the menu. The first one serves for switching between safe and unsafe movements. The safe movement means that the robot will not allow any movement, which could lead to the collision. This option is not available for every robot. The second button switches between global and local transformation system. The last button decides whether the end-effector will be moved or rotated in selected axis. 
 
 [[/images/steppingMenuButton.png]]                 [[/images/steppingMenu.png]] 
 
