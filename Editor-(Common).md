@@ -136,7 +136,7 @@ For
 
 
 
-[[/images/steppingMenuButton.png]]  [[/images/steppingMenu.png]] 
+[[/images/steppingMenuButton.png]]                 [[/images/steppingMenu.png]] 
 
 ## Objects management
 
