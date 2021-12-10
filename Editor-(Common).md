@@ -136,9 +136,7 @@ For
 
 
 
-[[/images/steppingMenu.png]]   |  [[/images/steppingMenuButton.png]]
-:------------------------------:|:----------------------:
-Object manipulation menu        |  3D manipulation widget
+[[/images/steppingMenuButton.png]] | [[/images/steppingMenu.png]] 
 
 ## Objects management
 
