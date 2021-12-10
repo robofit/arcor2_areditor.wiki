@@ -118,6 +118,9 @@ The object manipulation menu could be used to:
 The desired transform could be set using buttons in the lower part of the menu.
 
 [[/images/transformMenu.png]] 
+Solarized dark             |  Solarized Ocean
+:-------------------------:|:-------------------------:
+![[/images/transformMenu.png]]  |  ![[/images/gizmo.png]] 
 
 TODO: gizmo, kolečko, tlačítka
 
