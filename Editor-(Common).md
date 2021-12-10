@@ -131,6 +131,15 @@ The transform menu could be switched to the robot-mode with the switch in the le
 
 ## Robot stepping menu
 
+For 
+
+
+
+
+[[/images/steppingMenu.png]]   |  [[/images/steppingMenuButton.png]]
+:------------------------------:|:----------------------:
+Object manipulation menu        |  3D manipulation widget
+
 ## Objects management
 
 ### Names
