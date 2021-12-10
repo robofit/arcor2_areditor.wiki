@@ -123,7 +123,11 @@ The desired transform could be set using buttons in the lower part of the menu.
 :------------------------------:|:----------------------:
 Object manipulation menu        |  3D manipulation widget
 
-TODO: gizmo, kolečko, tlačítka
+The main part of the manipulataion menu is so-called transform wheel, which serves for the actual transformation of the object, based on the selected type of transformation (translation, rotation, scale) and selected axis. Under the wheel, there si a unit selector, which enables to select a degree for each transform.
+
+Selection of axis is done using the Sight in the middle of the screen. The axis is selected when the user intersects the sight with an axis of the gizmo. The axis remains selected until another axis is selected or the menu is closed. When any transformation is in progress (i.e. the transform wheel is moving), the axis selection is locked to avoid unwanted selection. The button with an image of palm could be used for free-movement of the object (i.e. the object is moved by the movement of the tablet). 
+
+The transform menu could be switched to the robot-mode with the switch in the left part of the menu. In this mode, the object will be attached to the robot end-effector and the user could release robots actuators using the palm-icon button.
 
 ## Robot stepping menu
 
