@@ -140,6 +140,6 @@ In the case an object with the same name is already presented in the scene, an u
 
 Any object could be removed using the _trash_ icon in the utility category of the main menu. 
 
-[[/images/rename.png]] 
+[[/images/remove.png]] 
 
 
