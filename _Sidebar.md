@@ -4,6 +4,10 @@
 ## [Connection to the Server][connection_to_the_server]
 
 ## [Main Screen][main_screen]
+* [Scenes][ms_scenes]
+* [Projects][ms_projects]
+* [Packages][ms_packages]
+* [Hamburger Menu][ms_hamburger_menu]
 
 ## [Editor (Common)][editor_common]
 * [Hamburger menu][ec_ham_menu]
@@ -26,6 +30,10 @@
 [connection_to_the_server]:https://github.com/robofit/arcor2_areditor/wiki/Connection-to-the-server
 
 [main_screen]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen
+[ms_scenes]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#scenes
+[ms_projects]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#projects
+[ms_packages]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#packages
+[ms_hamburger_menu]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#hamburger-menu
 
 [editor_common]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)
 [ec_ham_menu]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#hamburger-menu
