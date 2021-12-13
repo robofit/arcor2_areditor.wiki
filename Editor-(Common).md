@@ -2,6 +2,13 @@ The **Editor** is an AR-related part of the application, which is responsible fo
 
 ## AR Calibration
 
+When opening the **Editor** each first time when running the application, either Scene view or Project view, the AR tracking needs to be established and calibration needs to occur. Therefore, a user is prompted by the animation and notification to move the tablet slowly around the workspace. When the ARFoundation tracking library finds at least one horizontal plane and more than one feature point, the tracking is established and the calibration phase is launched automatically. To successfully calibrate, a tablet camera needs to be pointed to some visible calibration markers (defined on the AR Server). The calibration will happen automatically, when successful, a calibration cube is displayed on the marker or somewhere in the scene (based on where the center of the workspace is defined) and the AR-content (action objects, action points, etc.) is displayed.
+
+The system will try to recalibrate automatically every period of time (based on the settings, default is 120 seconds) to eliminate tracking drifts and virtual content "jumps". If in a need for recalibrating manually, the **Recalibrate** button in the [Hamburger menu](https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#hamburger-menu) can be used.
+
+[[/images/calibration_animation.png]] | [[/images/calibration_calibrated.png]]
+:-------------------------:|:-------------------------:
+
 ## Hamburger menu
 
 In the **Editor** hamburger menu can be seen hostname or IP address of the **ARServer** in the top line, followed by several buttons:
