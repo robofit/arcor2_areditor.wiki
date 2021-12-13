@@ -1,5 +1,7 @@
 The **Editor** is an AR-related part of the application, which is responsible for any 3D visualization and interaction. There is **Scene Editor** for creating and editing scenes and **Project Editor** for creating and editing projects. Detailed information of these two editors is to be found on respective pages. Here you can find common information, shared between both editors. 
 
+## AR Calibration
+
 ## Hamburger menu
 
 In the **Editor** hamburger menu can be seen hostname or IP address of the **ARServer** in the top line, followed by several buttons:
