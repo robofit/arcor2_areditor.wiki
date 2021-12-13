@@ -13,7 +13,7 @@ In the **Editor** hamburger menu can be seen hostname or IP address of the **ARS
 * Exit
     * Turns off the application
 
-[[/images/editorHamburgerMenu.png]]
+[[/images/editorHamburgerMenu_calib.png]]
 
 ## Main editor settings
 
