@@ -1,9 +1,9 @@
 # [AREditor][home]
 * [What is AREditor][home]
 
-## [Connection to the server][connection_to_the_server]
+## [Connection to the Server][connection_to_the_server]
 
-## [Scenes Projects Packages][scenes_projects_packages]
+## [Main Screen][main_screen]
 
 ## [Editor (Common)][editor_common]
 * [Hamburger menu][ec_ham_menu]
@@ -25,7 +25,7 @@
 
 [connection_to_the_server]:https://github.com/robofit/arcor2_areditor/wiki/Connection-to-the-server
 
-[scenes_projects_packages]:https://github.com/robofit/arcor2_areditor/wiki/Scenes---Projects---Packages
+[main_screen]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen
 
 [editor_common]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)
 [ec_ham_menu]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#hamburger-menu
