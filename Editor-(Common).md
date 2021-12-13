@@ -8,6 +8,8 @@ In the **Editor** hamburger menu can be seen hostname or IP address of the **ARS
     * Saves all notifications, errors, and communication with the server into a local file and uploaded to the **ARSever** as well
 * Show notifications
     * Shows all notifications since the app started
+* Recalibrate
+    * Recalibrates the tablet 
 * Disconnect
     * Disconnects from the server
 * Exit
