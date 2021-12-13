@@ -14,15 +14,15 @@ The system will try to recalibrate automatically every period of time (based on 
 In the **Editor** hamburger menu can be seen hostname or IP address of the **ARServer** in the top line, followed by several buttons:
 
 * Save logs
-    * Saves all notifications, errors, and communication with the server into a local file and uploaded to the **ARSever** as well
+    * Saves all notifications, errors, and communication with the server into a local file and uploaded to the **ARSever** as well.
 * Show notifications
-    * Shows all notifications since the app started
+    * Shows all notifications since the app started.
 * Recalibrate
-    * Recalibrates the tablet 
+    * Recalibrates the tablet. At least one calibration marker must be visible in the camera view.
 * Disconnect
-    * Disconnects from the server
+    * Disconnects from the server.
 * Exit
-    * Turns off the application
+    * Turns off the application.
 
 [[/images/editorHamburgerMenu_calib.png]]
 
