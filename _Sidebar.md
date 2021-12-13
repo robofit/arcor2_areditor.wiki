@@ -10,7 +10,7 @@
 * [Hamburger Menu][ms_hamburger_menu]
 
 ## [Editor (Common)][editor_common]
-* [AR Calibration][ar_calibration]
+* [AR Calibration][ec_ar_calibration]
 * [Hamburger menu][ec_ham_menu]
 * [Main editor settings][ec_main_editor_settings]
 * [Selector menu][ec_selector_menu]
@@ -37,7 +37,7 @@
 [ms_hamburger_menu]:https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#hamburger-menu
 
 [editor_common]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)
-[ec_calibration]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#ar-calibration
+[ec_ar_calibration]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#ar-calibration
 [ec_ham_menu]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#hamburger-menu
 [ec_main_editor_settings]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#main-editor-settings
 [ec_selector_menu]:https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#selector-menu
