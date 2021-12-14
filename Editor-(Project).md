@@ -97,6 +97,10 @@ Each action could contain 0..n parameters of selected type:
 
 Selected parameter types (*string*, *double*, *integer* and *bool*) could be either set explicitly by the value, or could be set using the project parameters (!!! **TODO**: add reference) or tied with value of another *action* (!!! **TODO**: add reference)
 
+|   s  |   s  |   s  |
+| --- | --- | --- |
+|   d  |  d   |     d|
+|  f   |  f   |  f   |
 
 ### Execution of action
 The individual *actions* could be executed using the *execute* button in the *home* category of the left menu. When pressed, the currently selected *action* will be executed. During the execution, no other action could be executed.
