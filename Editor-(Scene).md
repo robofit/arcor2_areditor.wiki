@@ -40,12 +40,25 @@ Action objects, with defined 3D mesh and set of aiming points, can be iterativel
 
 ## Virtual collision objects
 
+A virtual collision object is a special type of action object, which represents a collision area within the workspace, such as safety walls or robot no-go zones. They can be added dynamically directly from the AREditor, there is no need of having them pre-defined on the ARServer.
+
 ### Visualisation in the scene
+
+There are 3 types of collision objects: cube, sphere, and cylinder.
 
 ### Adding to the scene
 
-### Positioning 
+A collision object can be added to the scene by clicking the _Add_ and _Create new object type_ button from the left menu. In the right menu, 3 basic types of collision objects can be selected and added.
 
-#### Manual positioning
+[[/images/AOcollision.png]]
+
+### Positioning
+
+Collision objects can be positioned in exactly the same ways as action objects, either manually using the transform menu (see [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Common#object-manipulation-menu)) or precisely using the robot.
 
 #### Scaling
+
+Collision objects can be also scaled using the transform menu. The right-most button of the menu and corresponding axis must be selected, by moving the transform wheel the object is scaled.
+
+[[/images/AOcollisionscaling.png]]
+
