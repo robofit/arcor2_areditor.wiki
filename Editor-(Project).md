@@ -22,11 +22,15 @@ The *action points* are visualized as a spheres at the defined position. The siz
 ### Adding to the scene
 An *action point* could be added to the scene using the *add* category of the left menu. When the user has selected any object which could serves as a parent of an *action point* (i.e. any *action object* or another *action point*), the new *action point* is added with the selected object as its parent. When no object is selected, the new *action point* is added with no parent (i.e. is global).
 
+[[/images/addActionPoint.png]]
+
 #### Manually
 Using the *action point* button in the *add* category of the left menu, the *action point* is added manually to the scene, meaning that its position is set 0.5 meters from the tablet in the direction of sight.
 
 #### Using robot
 Using the *action point with robot* button in the *add* category of the left menu, the *action point* is added at the position of the currently selected end-effector. Default orientation is added to the newly created *action point*, representing the current pose of the end-effector. Joint configuration of the selected robot's arm is added as well.
+
+[[/images/addActionPointRobot.png]]
 
 ### Orientations
 Orientations could be optionally stored in any *action point*. Together with the *action point* position, they represent poses in the environment. In the scene, they are represented with small arrow around the *action point*, showing the actual orientation (and, for example, orientation of the end effector in that pose).
@@ -42,16 +46,18 @@ Robot joints represent an arbitrary robot's arm configuration (i.e. the posture 
 
 Contrary to orientations, any *robot joints* are valid only for the robot they have been created with. 
 
-!!! TODO: add images
+[[/images/actionPointAimingMenuJoints.png]]
 
 ### Positioning of AP
 The position of the *action point* is determined upon the creation process and it could be changed later, by various ways.
 
 #### Aiming using robot
-The most precise method of defining position of *action point* in "free space" is by using a robot. The *action point's* position could be aligned with currently selected robot either by using the *object manipulation menu* (!!! **TODO**: add reference), or by using the *action point aiming menu*. 
+The most precise method of defining position of *action point* in "free space" is by using a robot. The *action point's* position could be aligned with currently selected robot either by using the *[object manipulation menu](https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#object-manipulation-menu)*, or by using the *action point aiming menu*. 
 
 #### Manual
-The *action points* could be manipulated using the *object manipulation menu*. In the *action point aiming menu*, the position of the *action point* could also be set directly, using its 3D coordinates (only when expert mode is enabled).
+The *action points* could be manipulated using the *[object_manipulation_menu](https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#object-manipulation-menu)*. In the *action point aiming menu*, the position of the *action point* could also be set directly, using its 3D coordinates (only when expert mode is enabled).
+
+[[/images/actionPointAimingMenu.png]]
 
 ## Actions
 The *action* represents one step in the robot's program. This step could be composed from several atomic robot instructions (such as action pick could be composed from several move instructions and gripper position instruction). Each *action* belongs to exactly one *action point*. This relationship is made purely for visualization and has no implicit semantical meanings, although the action is typically placed to the *action point* in the spot, where the actual *action* takes place. 
@@ -59,8 +65,12 @@ The *action* represents one step in the robot's program. This step could be comp
 ### Visualization in the scene
 The *actions* are represented by small, 3D arrows above the *action points*. When the action is connected with a following *action*, the orientation of the arrow is set in the direction of the following action. 
 
+[[/images/simpleScene.png]]
+
 ### Adding to the scene
 Actions are added using the *Add action* button in the *add* category of the left menu. To add an action, some *action point* needs to be selected first. After the button was hit, a menu with all available *actions* is opened. The *actions* are categorized by corresponding *action objects*, presented in the scene, which servers as a *actions* providers (i.e. any *action object* could provide an *action*). After selection of desired action, the *action* is added to the selected *action point* with default parameters.
+
+[[/images/addAction.png]]
 
 ### Action parameters
 Each action could contain 0..n parameters of selected type:
@@ -91,6 +101,8 @@ Selected parameter types (*string*, *double*, *integer* and *bool*) could be eit
 ### Execution of action
 The individual *actions* could be executed using the *execute* button in the *home* category of the left menu. When pressed, the currently selected *action* will be executed. During the execution, no other action could be executed.
 
+[[/images/executeBtn.png]]
+
 ## Connections
 The program flow is defined by the sequence of connected *actions*. The connections serves as a visualization of the state transition from one *action* to another. Depending on the type of value, returned from the *action*, there could be one or more connections coming out from the *action*:
 
@@ -106,6 +118,8 @@ There could be multiple "incoming" connection to any *action*, regardless of its
 ### Visualization in the scene
 The connection is visualized as a blue line between two actions. The "direction" of the program flow is suggested by the orientation of arrows, representing *actions*.
 
+[[/images/simpleScene.png]]
+
 ### Adding to the scene
 The connection is added to the scene in this way:
 
@@ -114,12 +128,15 @@ The connection is added to the scene in this way:
 3. If the selected *action* has supported return value type (see above) a dialog appears, allowing the user to select desired output value (i.e. if the newly created connection should be executed only when specific value is returned from the *action*)
 4. Select second *action*, i.e. the *action* where the new transition will end
 
+[[/images/addConnection.png]]
+
 Each connection could be edited or removed in this way:
 
 1. Select an *action*, where a connection you want to edit or remove ends
-2. The connection will "stick" to the *sight*
-3. Edit: select a new *action*, where the connection will end
-4. Remove: cancel the selection process by pressing the "X" button in the lower part of the screen   
+2. Press the *Add connection* button in *add* category of the left menu.
+3. The connection will "stick" to the *sight*
+4. Edit: select a new *action*, where the connection will end
+5. Remove: cancel the selection process by pressing the "X" button in the lower part of the screen   
 
 ## Program
 The program itself is composed from the individual *actions*, executed in the order given by the connections. The program could be executed directly from the *Project editor*, or packed into self-contained package and executed later.
@@ -127,15 +144,23 @@ The program itself is composed from the individual *actions*, executed in the or
 ### Package creation
 The package could by created using the *create package* button in the *home* category of left menu. Using the dialog, the user could define the name of the package. When the package is created, it will appear in the packages list in the main screen (!!! add reference).
 
+[[/images/createPackage.png]]
+
 ### Temporary package run
 During the development phase, the package could be run within the *Project editor*, using the *execute* button when the *START action* is selected. Internally, temporal package will be created and executed and after the execution (finished either by project exception or by pressing the *stop execution* button) the *Project editor* is opened again.
+
+[[/images/executeBtn.png]]
 
 ### Debug mode
 From within the *Project editor*, the program could be run in debug mode, meaning that the execution will be automatically paused when action attached to *action point* marked as a break point is being executed. When the execution is paused, the user could step over next actions or resume the execution again. Moreover, when the debug run is selected, a dialog appears to allow the user to pause execution on the first action. 
 
 The debug run is started using the *debug* button when the *START action* is selected.
 
+[[/images/debugButton.png]]
+
 #### Break points
 Using the *debug* button when an *action point* is selected causes that the selected *action point* is marked as a break point. In the scene it is visualized by the red color of the *action point*.
+
+[[/images/breakPoint.png]]
 
 
