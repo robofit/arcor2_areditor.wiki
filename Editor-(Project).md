@@ -12,7 +12,7 @@ Any *action object* or *collision object* could be added to the *block list*, ca
 !!! **TODO**: add reference to selector menu
 
 ## Action points
-Action objects servers as a spatial anchors in the scene. They represent important points in the environment, such as position of the object to be picked, position of the hole where a peg should be inserted etc. The *action point* itself only represent the position and not the rotation. Each *action point* in fact is a container, which could contain several orientations or robot's joints values. This means that one *action point* could represents several *poses* and/or robot arm configurations.
+*Action points* serves as a spatial anchors in the scene. They represent important points in the environment, such as position of the object to be picked, position of the hole where a peg should be inserted etc. The *action point* itself only represent the position and not the rotation. Each *action point* in fact is a container, which could contain several orientations or robot's joints values. This means that one *action point* could represents several *poses* and/or robot arm configurations.
 
 The *action point* could be defined as global (i.e. has no parent) or it could be added into a hierarchy (*action object* or another *action point* could serve as a parent), meaning that any spatial change to the parent will influence corresponding spatial change for all descendants.  
 
@@ -63,28 +63,79 @@ The *actions* are represented by small, 3D arrows above the *action points*. Whe
 Actions are added using the *Add action* button in the *add* category of the left menu. To add an action, some *action point* needs to be selected first. After the button was hit, a menu with all available *actions* is opened. The *actions* are categorized by corresponding *action objects*, presented in the scene, which servers as a *actions* providers (i.e. any *action object* could provide an *action*). After selection of desired action, the *action* is added to the selected *action point* with default parameters.
 
 ### Action parameters
+Each action could contain 0..n parameters of selected type:
+* *string*
+	* Arbitrary text
+* *double*
+	* Decimal, a minimal and/or maximal value for the parameter could be set in *object type* definition
+* *integer*
+	* A minimal and/or maximal value for the parameter could be set in *object type* definition
+* *bool*
+	* Truth or false
+* *pose*
+	* Combination of *action point* and its *orientation*
+	* Could be selected using the *sight* button next to the parameter
+* *joints*
+	* Combination of *action point* and its *robot joints*
+	* Could be selected using the dropdown
+* *string_enum*
+	* Enumeration of strings
+	* Selected using the dropdown with all available values
+* *int_enum*.
+	* Enumeration of integers
+	* Selected using the dropdown with all available values
+
+Selected parameter types (*string*, *double*, *integer* and *bool*) could be either set explicitly by the value, or could be set using the project parameters (!!! **TODO**: add reference) or tied with value of another *action* (!!! **TODO**: add reference)
+
 
 ### Execution of action
-
-
+The individual *actions* could be executed using the *execute* button in the *home* category of the left menu. When pressed, the currently selected *action* will be executed. During the execution, no other action could be executed.
 
 ## Connections
+The program flow is defined by the sequence of connected *actions*. The connections serves as a visualization of the state transition from one *action* to another. Depending on the type of value, returned from the *action*, there could be one or more connections coming out from the *action*:
+
+* *bool*
+	* one connection for "any" returned value
+	* or two connections, one for when the result is True, the other one for when the result is False 
+* *string_enum* and *int_enum*
+	* one connection for "any" returned value
+	* or *N* connections, one for each value, where *N* equals the size of the enumeration
+
+There could be multiple "incoming" connection to any *action*, regardless of its type of its return value type.
 
 ### Visualization in the scene
+The connection is visualized as a blue line between two actions. The "direction" of the program flow is suggested by the orientation of arrows, representing *actions*.
 
 ### Adding to the scene
+The connection is added to the scene in this way:
 
+1. Select first *action*, i.e. the *action* where the new transition will start 
+2. Press the *Add connection* button in *add* category of the left menu.
+3. If the selected *action* has supported return value type (see above) a dialog appears, allowing the user to select desired output value (i.e. if the newly created connection should be executed only when specific value is returned from the *action*)
+4. Select second *action*, i.e. the *action* where the new transition will end
 
+Each connection could be edited or removed in this way:
+
+1. Select an *action*, where a connection you want to edit or remove ends
+2. The connection will "stick" to the *sight*
+3. Edit: select a new *action*, where the connection will end
+4. Remove: cancel the selection process by pressing the "X" button in the lower part of the screen   
 
 ## Program
+The program itself is composed from the individual *actions*, executed in the order given by the connections. The program could be executed directly from the *Project editor*, or packed into self-contained package and executed later.
 
 ### Package creation
+The package could by created using the *create package* button in the *home* category of left menu. Using the dialog, the user could define the name of the package. When the package is created, it will appear in the packages list in the main screen (!!! add reference).
 
 ### Temporary package run
+During the development phase, the package could be run within the *Project editor*, using the *execute* button when the *START action* is selected. Internally, temporal package will be created and executed and after the execution (finished either by project exception or by pressing the *stop execution* button) the *Project editor* is opened again.
 
 ### Debug mode
+From within the *Project editor*, the program could be run in debug mode, meaning that the execution will be automatically paused when action attached to *action point* marked as a break point is being executed. When the execution is paused, the user could step over next actions or resume the execution again. Moreover, when the debug run is selected, a dialog appears to allow the user to pause execution on the first action. 
+
+The debug run is started using the *debug* button when the *START action* is selected.
 
 #### Break points
-
+Using the *debug* button when an *action point* is selected causes that the selected *action point* is marked as a break point. In the scene it is visualized by the red color of the *action point*.
 
 
