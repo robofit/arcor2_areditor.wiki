@@ -18,6 +18,10 @@ After clicking on the wanted object type, a dialog with parameters adjustment po
 
 ### Parameters settings
 
+Parameters of action object that is already added to the scene can be changed by hitting the _Utility_ and _Open menu_ button in the left menu. 
+
+[[/images/AOparametersettings.png]]
+
 ### Positioning of action object
 
 #### Manual positioning
