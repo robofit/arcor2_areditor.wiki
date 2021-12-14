@@ -145,7 +145,7 @@ Each connection could be edited or removed in this way:
 The program itself is composed of the individual *actions*, executed in the order given by the connections. The program could be executed directly from the *Project editor*, or packed into the self-contained package and executed later.
 
 ### Package creation
-The package could be created using the *create package* button in the *home* category of the left menu. Using the dialog, the user could define the name of the package. When the package is created, it will appear in the packages list on the main screen (!!! add reference).
+The package could be created using the *create package* button in the *home* category of the left menu. Using the dialog, the user could define the name of the package. When the package is created, it will appear in the [packages list](https://github.com/robofit/arcor2_areditor/wiki/Main-Screen#packages) on the main screen.
 
 [[/images/createPackage.png]]
 
