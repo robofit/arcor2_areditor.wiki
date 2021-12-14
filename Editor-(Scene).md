@@ -24,11 +24,19 @@ Parameters of action object that is already added to the scene can be changed by
 
 ### Positioning of action object
 
+Action objects can be positioned either manually, using the transform menu, or they can be aimed using the robot.
+
 #### Manual positioning
 
 See [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Common#object-manipulation-menu)
 
 #### Action object aiming
+
+When aiming using the robot, the action object snaps to the robot's end-effector and can be positioned in a very precise position within the workspace. There are also undo and redo buttons for reverting the transformations.
+
+Action objects, with defined 3D mesh and set of aiming points, can be iteratively aimed by setting the positions of individual aiming points using the robot's end-effector. For this purpose, there is a menu allowing manual or automatic selection of these points and saving their positions. At the top of this menu is a description of the currently selected robot that will be used for aiming. The following buttons are used to control the aiming process itself and allow you to start, complete and cancel it. Using the _Save position_ button, the current position of the robot's end-effector for the currently selected aiming point is saved (the given point is successfully aimed). The active aiming point can be selected either automatically, based on its distance from the end-effector (suitable only if the action object is already at least approximately aimed) or manually using the _Next point_ and _Previous point_ buttons. The aiming point selection method can be picked using the _Automatic point selection_ switch.
+
+[[/images/AOaimingmenu.png]] [[/images/AOaimingscreen.png]]
 
 ## Virtual collision objects
 
