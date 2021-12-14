@@ -1,19 +1,30 @@
 The **Editor** is an AR-related part of the application, which is responsible for any 3D visualization and interaction. There is **Scene Editor** for creating and editing scenes and **Project Editor** for creating and editing projects. Detailed information of these two editors is to be found on respective pages. Here you can find common information, shared between both editors. 
 
+## AR Calibration
+
+When opening the **Editor** each first time when running the application, either Scene view or Project view, the AR tracking needs to be established and calibration needs to occur. Therefore, a user is prompted by the animation and notification to move the tablet slowly around the workspace. When the ARFoundation tracking library finds at least one horizontal plane and more than one feature point, the tracking is established and the calibration phase is launched automatically. To successfully calibrate, a tablet camera needs to be pointed to some visible calibration markers (defined on the AR Server). The calibration will happen automatically, when successful, a calibration cube is displayed on the marker or somewhere in the scene (based on where the center of the workspace is defined) and the AR-content (action objects, action points, etc.) is displayed.
+
+The system will try to recalibrate automatically every period of time (based on the [settings](https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#ar-related-settings), default is 120 seconds) to eliminate tracking drifts and virtual content "jumps". If in a need for recalibrating manually, the **Recalibrate** button in the [Hamburger menu](https://github.com/robofit/arcor2_areditor/wiki/Editor-(Common)#hamburger-menu) can be used.
+
+[[/images/calibration_animation.png]] | [[/images/calibration_calibrated.png]]
+:-------------------------:|:-------------------------:
+
 ## Hamburger menu
 
 In the **Editor** hamburger menu can be seen hostname or IP address of the **ARServer** in the top line, followed by several buttons:
 
 * Save logs
-    * Saves all notifications, errors, and communication with the server into a local file and uploaded to the **ARSever** as well
+    * Saves all notifications, errors, and communication with the server into a local file and uploaded to the **ARSever** as well.
 * Show notifications
-    * Shows all notifications since the app started
+    * Shows all notifications since the app started.
+* Recalibrate
+    * Recalibrates the tablet. At least one calibration marker must be visible in the camera view.
 * Disconnect
-    * Disconnects from the server
+    * Disconnects from the server.
 * Exit
-    * Turns off the application
+    * Turns off the application.
 
-[[/images/editorHamburgerMenu.png]]
+[[/images/editorHamburgerMenu_calib.png]]
 
 ## Main editor settings
 
@@ -130,6 +141,14 @@ Selection of axis is done using the Sight in the middle of the screen. The axis 
 The transform menu could be switched to the robot-mode with the switch in the left part of the menu. In this mode, the object will be attached to the robot end-effector and the user could release robots actuators using the palm-icon button.
 
 ## Robot stepping menu
+
+For the movement of the robot a robot stepping menu could be used. The robot stepping menu could be opened using the arrows button under the robot category. The menu itself has similar appearance as the object manipulation menu. Instead of the transform wheel, there are just two buttons (+, -) for making of one step in the selected axis, using the plus for movement in the direction of the axis, or the minus for movement in the opposite direction. The lenght of the step could be set using the arrows under the buttons. For movement axis selection, the same gizmo as with the object manipulation menu.
+
+In the above part of the menu, there is a button with the palm icon, which could be used to release the robot's actuators and allow manual navigation of the robot. Next to it, a button "Set perpendicular" button is placed, which serves for aligning of the end-effector perpendicular to the ground. Bellow these buttons, a speed slider is presented, which will affect the speed of the end-effector movement.
+
+Three switches are presented in the left part of the menu. The first one serves for switching between safe and unsafe movements. The safe movement means that the robot will not allow any movement, which could lead to the collision. This option is not available for every robot. The second button switches between global and local transformation system. The last button decides whether the end-effector will be moved or rotated in selected axis. 
+
+[[/images/steppingMenuButton.png]]                 [[/images/steppingMenu.png]] 
 
 ## Objects management
 
