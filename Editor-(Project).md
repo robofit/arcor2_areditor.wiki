@@ -68,7 +68,7 @@ The *actions* are represented by small, 3D arrows above the *action points*. Whe
 [[/images/simpleScene.png]]
 
 ### Adding to the scene
-Actions are added using the *Add action* button in the *add* category of the left menu. To add an action, some *action point* needs to be selected first. After the button was hit, a menu with all available *actions* is opened. The *actions* are categorized by corresponding *action objects*, presented in the scene, which servers as a *actions* providers (i.e. any *action object* could provide an *action*). After the selection of desired action, the *action* is added to the selected *action point* with default parameters.
+Actions are added using the *Add action* button in the *add* category of the left menu. To add an action, some *action point* needs to be selected first. After the button was hit, a menu with all available *actions* is opened. The *actions* are categorized by corresponding *action objects*, presented in the scene, which servers as a *actions* providers (i.e. any *action object* could provide an *action*). After the selection of desired action, the *action* is added to the selected *action point* with default parameters. Right after that, the action parameters menu is opened and the user could alter the parameter's value.
 
 [[/images/addAction.png]]
 
