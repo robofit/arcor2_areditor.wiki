@@ -24,20 +24,41 @@ Parameters of action object that is already added to the scene can be changed by
 
 ### Positioning of action object
 
+Action objects can be positioned either manually, using the transform menu, or they can be aimed using the robot.
+
 #### Manual positioning
 
 See [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Common#object-manipulation-menu)
 
 #### Action object aiming
 
+When aiming using the robot, the action object snaps to the robot's end-effector and can be positioned in a very precise position within the workspace. There are also undo and redo buttons for reverting the transformations.
+
+Action objects, with defined 3D mesh and set of aiming points, can be iteratively aimed by setting the positions of individual aiming points using the robot's end-effector. For this purpose, there is a menu allowing manual or automatic selection of these points and saving their positions. At the top of this menu is a description of the currently selected robot that will be used for aiming. The following buttons are used to control the aiming process itself and allow you to start, complete and cancel it. Using the _Save position_ button, the current position of the robot's end-effector for the currently selected aiming point is saved (the given point is successfully aimed). The active aiming point can be selected either automatically, based on its distance from the end-effector (suitable only if the action object is already at least approximately aimed) or manually using the _Next point_ and _Previous point_ buttons. The aiming point selection method can be picked using the _Automatic point selection_ switch.
+
+[[/images/AOaimingmenu.png]] [[/images/AOaimingscreen.png]]
+
 ## Virtual collision objects
+
+A virtual collision object is a special type of action object, which represents a collision area within the workspace, such as safety walls or robot no-go zones. They can be added dynamically directly from the AREditor, there is no need of having them pre-defined on the ARServer.
 
 ### Visualisation in the scene
 
+There are 3 types of collision objects: cube, sphere, and cylinder.
+
 ### Adding to the scene
 
-### Positioning 
+A collision object can be added to the scene by clicking the _Add_ and _Create new object type_ button from the left menu. In the right menu, 3 basic types of collision objects can be selected and added.
 
-#### Manual positioning
+[[/images/AOcollision.png]]
+
+### Positioning
+
+Collision objects can be positioned in exactly the same ways as action objects, either manually using the transform menu (see [Editor | Object manipulation](https://github.com/robofit/arcor2_areditor/wiki/Editor-%7C-Common#object-manipulation-menu)) or precisely using the robot.
 
 #### Scaling
+
+Collision objects can be also scaled using the transform menu. The right-most button of the menu and corresponding axis must be selected, by moving the transform wheel the object is scaled.
+
+[[/images/AOcollisionscaling.png]]
+
