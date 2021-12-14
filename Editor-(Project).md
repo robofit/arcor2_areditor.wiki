@@ -143,6 +143,8 @@ Each connection could be edited or removed in this way:
 4. Edit: select a new *action*, where the connection will end
 5. Remove: cancel the selection process by pressing the "X" button in the lower part of the screen   
 
+[[/images/addConnectionScene.png]]
+
 ## Program
 The program itself is composed of the individual *actions*, executed in the order given by the connections. The program could be executed directly from the *Project editor*, or packed into the self-contained package and executed later.
 
